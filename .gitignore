@@ -1,0 +1,26 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Build outputs
+dist/
+build/
+*.out
+
+# Environment variables (Sensitive)
+.env
+.env.local
+
+# Logs and databases
+*.log
+npm-debug.log*
+db.sqlite3
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE/Editor settings
+.vscode/
+.idea/
+*.swp
